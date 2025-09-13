@@ -69,4 +69,4 @@ I'm a passionate and dedicated professional with experience in building intellig
 
 ### 📫 Connect with me
 
-[LinkedIn](https://linkedin.com/in/rohitkusharma) | [GitHub](https://github.com/rohitkusharma)
+[Portfolio](https://rohitkusharma.github.io/) | [LinkedIn](https://linkedin.com/in/rohitkusharma) | [GitHub](https://github.com/rohitkusharma)
